@@ -18,8 +18,7 @@ export const askGemini = async (prompt: string): Promise<string> => {
   if (!prompt || !prompt.trim()) return "أنا هنا للمساعدة، كيف يمكنني دعمك اليوم؟ 🌙";
 
   try {
-const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_API_KEY });
-    
+const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_API_KEY });    
     const response = await ai.models.generateContent({
       model: 'gemini-3-flash-preview',
       contents: prompt,
