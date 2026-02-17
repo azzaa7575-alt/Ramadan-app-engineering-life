@@ -1,0 +1,7 @@
+{
+  "name": "Ramadan Life Engineering - هندسة الحياة",
+  "description": "A comprehensive Ramadan tracking application featuring prayer times, Quran khatma progress, daily task management, and an AI-powered spiritual assistant using Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
